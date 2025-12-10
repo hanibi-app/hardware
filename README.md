@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![한니비 로고](project-images/logo.png)
+<img src="project-images/logo.png" alt="한니비 로고" width="200" />
 
 **미생물을 활용한 친환경 음식물 처리 시스템**
 

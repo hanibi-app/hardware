@@ -440,13 +440,13 @@ hardware/
 
 ### 시스템 전체 사진
 <div align="center">
-  <img src="project-images/system-overview1.jpg" alt="시스템 전체" width="45%" style="margin-right: 2%;" />
-  <img src="project-images/system-overview2.jpg" alt="시스템 전체" width="45%" />
+  <img src="project-images/system-overview1.jpeg" alt="시스템 전체" width="45%" style="margin-right: 2%;" />
+  <img src="project-images/system-overview2.jpeg" alt="시스템 전체" width="45%" />
 </div>
 
 ### 터치스크린 UI
 <div align="center">
-  <img src="project-images/nextion-ui.jpg" alt="터치스크린" width="60%" />
+  <img src="project-images/nextion-ui.jpeg" alt="터치스크린" width="60%" />
 </div>
 
 ---

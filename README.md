@@ -125,8 +125,6 @@
 └─────────────────────────────────────────┘
 ```
 
-![하드웨어 구성도](images/hardware-diagram.png)
-
 ---
 
 ## 🏗️ 시스템 아키텍처
@@ -441,13 +439,15 @@ hardware/
 ## 📸 이미지
 
 ### 시스템 전체 사진
-![시스템 전체](images/system-overview.jpg)
-
-### 하드웨어 배선도
-![배선도](images/wiring-diagram.jpg)
+<div align="center">
+  <img src="project-images/system-overview1.jpg" alt="시스템 전체" width="45%" style="margin-right: 2%;" />
+  <img src="project-images/system-overview2.jpg" alt="시스템 전체" width="45%" />
+</div>
 
 ### 터치스크린 UI
-![터치스크린](images/nextion-ui.jpg)
+<div align="center">
+  <img src="project-images/nextion-ui.jpg" alt="터치스크린" width="60%" />
+</div>
 
 ---
 
